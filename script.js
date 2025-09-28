@@ -10,5 +10,6 @@ function increment() {
 function save() {
   let countSave = " " + count + " -";
   saveEl.innerText += countSave;
-  console.log(count);
+  count = 0;
+  countEl.innerText = 0;
 }
